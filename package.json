@@ -1,0 +1,4 @@
+{"name":"voice-assistant","private":true,"type":"module",
+"scripts":{"dev":"vite","server":"node --env-file=.env server/index.js","build":"tsc --noEmit && vite build","start":"node --env-file=.env server/index.js"},
+"dependencies":{"express":"^4.21.2","react":"^18.3.1","react-dom":"^18.3.1"},
+"devDependencies":{"@tailwindcss/vite":"^4.0.0","@types/react":"^18.3.12","@types/react-dom":"^18.3.1","@vitejs/plugin-basic-ssl":"^1.2.0","@vitejs/plugin-react":"^4.3.4","tailwindcss":"^4.0.0","typescript":"^5.7.2","vite":"^6.0.0"}}
